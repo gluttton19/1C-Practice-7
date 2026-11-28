@@ -5794,7 +5794,7 @@
 					<v8:content>Считать дисконтную карту</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+K</Shortcut>
+			<Shortcut>K</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.СчитатьДисконтнуюКарту</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>

@@ -10417,7 +10417,7 @@
 					<v8:content>Синхронизировать c Google</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+F5</Shortcut>
+			<Shortcut>F5</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.GoogleДобавить</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -11265,7 +11265,7 @@
 					<v8:content>Синхронизировать с внешними календарями</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+F5</Shortcut>
+			<Shortcut>F5</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.СинхронизацияДанных</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>

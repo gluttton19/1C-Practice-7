@@ -439,7 +439,7 @@
 											<v8:content>Доступен</v8:content>
 										</v8:item>
 									</Title>
-									<Shortcut>Cmd+S</Shortcut>
+									<Shortcut>S</Shortcut>
 									<EditMode>EnterOnInput</EditMode>
 									<AutoEditMode>true</AutoEditMode>
 									<RadioButtonType>Tumbler</RadioButtonType>

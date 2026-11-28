@@ -613,7 +613,7 @@
 															<ChildItems>
 																<InputField name="ВидПервичногоДокумента" id="502">
 																	<DataPath>Объект.ВидПервичногоДокумента</DataPath>
-																	<Shortcut>Cmd+S</Shortcut>
+																	<Shortcut>S</Shortcut>
 																	<AutoMaxWidth>false</AutoMaxWidth>
 																	<MaxWidth>28</MaxWidth>
 																	<ListChoiceMode>true</ListChoiceMode>
@@ -2405,7 +2405,7 @@
 					<v8:content>Записать документ</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+S</Shortcut>
+			<Shortcut>S</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Write</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -2450,7 +2450,7 @@
 					<v8:content>Провести документ и закрыть форму</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Enter</Shortcut>
+			<Shortcut>Enter</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.WriteAndClose</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

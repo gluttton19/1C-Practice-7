@@ -296,7 +296,7 @@
 							<v8:content>История связей</v8:content>
 						</v8:item>
 					</Title>
-					<Shortcut>Cmd+S</Shortcut>
+					<Shortcut>S</Shortcut>
 					<Width>50</Width>
 					<Behavior>Usual</Behavior>
 					<ShowTitle>true</ShowTitle>

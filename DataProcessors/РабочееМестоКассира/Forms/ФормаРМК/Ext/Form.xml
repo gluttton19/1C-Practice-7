@@ -25641,7 +25641,7 @@ N руб.
 					<v8:content>Скидка на чек</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+C</Shortcut>
+			<Shortcut>C</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.Sale</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>

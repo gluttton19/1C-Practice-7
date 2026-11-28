@@ -7239,7 +7239,7 @@
 					<v8:content>Пометить как прочитанное / непрочитанное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Action>ПометитьКакПрочитанное</Action>
 			<FunctionalOptions>
 				<Item>FunctionalOption.ИспользоватьПрочтениеДокументовЭДО</Item>
@@ -7336,7 +7336,7 @@
 					<v8:content>Печать электронного документа</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+P</Shortcut>
+			<Shortcut>P</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Print</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -7834,7 +7834,7 @@
 					<v8:content>Печать электронного документа</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+P</Shortcut>
+			<Shortcut>P</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Print</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -7925,7 +7925,7 @@
 					<v8:content>Пометить как прочитанное / непрочитанное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Action>ПометитьКакПрочитанное</Action>
 			<FunctionalOptions>
 				<Item>FunctionalOption.ИспользоватьПрочтениеДокументовЭДО</Item>

@@ -62,7 +62,7 @@
 							<v8:content>Найти валюту</v8:content>
 						</v8:item>
 					</ToolTip>
-					<Shortcut>Option+F</Shortcut>
+					<Shortcut>F</Shortcut>
 					<EditMode>EnterOnInput</EditMode>
 					<AutoEditMode>true</AutoEditMode>
 					<Height>1</Height>

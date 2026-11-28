@@ -6041,7 +6041,7 @@
 					<v8:content>Удалить только в 1С</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+D</Shortcut>
+			<Shortcut>Shift+D</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.MarkToDelete</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

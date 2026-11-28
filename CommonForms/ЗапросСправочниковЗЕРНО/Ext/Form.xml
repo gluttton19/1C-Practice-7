@@ -319,7 +319,7 @@
 						</UsualGroup>
 						<InputField name="СтатусРезультатовИсследований" id="233">
 							<DataPath>СтатусРезультатовИсследований</DataPath>
-							<Shortcut>Cmd+S</Shortcut>
+							<Shortcut>S</Shortcut>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoEditMode>true</AutoEditMode>
 							<ListChoiceMode>true</ListChoiceMode>

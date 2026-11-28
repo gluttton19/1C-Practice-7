@@ -65,7 +65,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>None</TitleLocation>
-					<Shortcut>Cmd+F</Shortcut>
+					<Shortcut>F</Shortcut>
 					<HorizontalAlign>Right</HorizontalAlign>
 					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
 					<EditMode>EnterOnInput</EditMode>

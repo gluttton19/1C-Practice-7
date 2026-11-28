@@ -22,7 +22,7 @@
 				<xr:Ref>CommonPicture.СтруктураПодчиненности</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
 			</Picture>
-			<Shortcut>Cmd+Shift+S</Shortcut>
+			<Shortcut>Shift+S</Shortcut>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<CommandParameterType>
 				<v8:Type>cfg:DocumentRef.СписаниеЗапасов</v8:Type>

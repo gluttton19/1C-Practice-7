@@ -3091,7 +3091,7 @@
 					<v8:content>Создать новый элемент списка</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+S</Shortcut>
+			<Shortcut>Shift+S</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.CreateListItem</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -3113,7 +3113,7 @@
 					<v8:content>Прайс лист скопировать</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+Shift+S</Shortcut>
+			<Shortcut>Shift+S</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.CloneObject</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -3134,7 +3134,7 @@
 					<v8:content>Прайс лист выбрать</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+O</Shortcut>
+			<Shortcut>Shift+O</Shortcut>
 			<Action>ПрайсЛистВыбрать</Action>
 		</Command>
 		<Command name="ФайлОтправить" id="10">

@@ -35,7 +35,7 @@
 					<v8:content>Командная панель</v8:content>
 				</v8:item>
 			</Title>
-			<Shortcut>Cmd+F</Shortcut>
+			<Shortcut>F</Shortcut>
 			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
 			<Group>HorizontalIfPossible</Group>
 			<HorizontalAlign>Right</HorizontalAlign>
@@ -63,7 +63,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>None</TitleLocation>
-					<Shortcut>Cmd+F</Shortcut>
+					<Shortcut>F</Shortcut>
 					<EditMode>EnterOnInput</EditMode>
 					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>

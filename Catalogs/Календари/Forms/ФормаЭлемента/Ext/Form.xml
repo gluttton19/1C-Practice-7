@@ -177,7 +177,7 @@
 										<RadioButtonField name="СпособЗаполненияПоНеделям" id="169">
 											<DataPath>Объект.СпособЗаполнения</DataPath>
 											<TitleLocation>Top</TitleLocation>
-											<Shortcut>Option+2</Shortcut>
+											<Shortcut>2</Shortcut>
 											<EditMode>EnterOnInput</EditMode>
 											<AutoEditMode>true</AutoEditMode>
 											<RadioButtonType>Tumbler</RadioButtonType>

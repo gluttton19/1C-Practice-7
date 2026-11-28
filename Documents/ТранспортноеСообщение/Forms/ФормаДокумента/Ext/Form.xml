@@ -1551,7 +1551,7 @@
 					<v8:content>Команда выгрузить вложения</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+D</Shortcut>
+			<Shortcut>D</Shortcut>
 			<Action>КомандаВыгрузитьВложения</Action>
 			<CurrentRowUse>DontUse</CurrentRowUse>
 		</Command>
@@ -1568,7 +1568,7 @@
 					<v8:content>Выгрузить зашифрованный транспортный контейнер</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+E</Shortcut>
+			<Shortcut>E</Shortcut>
 			<Action>КомандаКонтейнер</Action>
 			<CurrentRowUse>DontUse</CurrentRowUse>
 		</Command>
@@ -1654,7 +1654,7 @@
 					<v8:content>Отобразить состав дополнительных реквизитов заголовка</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+E</Shortcut>
+			<Shortcut>E</Shortcut>
 			<Action>КомандаДополнительныеРеквизиты</Action>
 			<CurrentRowUse>DontUse</CurrentRowUse>
 		</Command>

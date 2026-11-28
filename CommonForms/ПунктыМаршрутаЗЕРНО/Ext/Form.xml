@@ -775,7 +775,7 @@
 					<v8:content>Снять отметку</v8:content>
 				</v8:item>
 			</Title>
-			<Shortcut>Cmd+S</Shortcut>
+			<Shortcut>S</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.UncheckAll</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

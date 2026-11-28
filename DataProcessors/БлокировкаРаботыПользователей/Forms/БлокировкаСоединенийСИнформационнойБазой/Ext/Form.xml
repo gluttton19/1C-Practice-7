@@ -127,7 +127,7 @@
 											<v8:content>Период блокировки</v8:content>
 										</v8:item>
 									</Title>
-									<Shortcut>Cmd+S</Shortcut>
+									<Shortcut>S</Shortcut>
 									<Group>HorizontalIfPossible</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
@@ -355,7 +355,7 @@
 															<v8:content>Период блокировки 1</v8:content>
 														</v8:item>
 													</Title>
-													<Shortcut>Cmd+S</Shortcut>
+													<Shortcut>S</Shortcut>
 													<Group>HorizontalIfPossible</Group>
 													<Behavior>Usual</Behavior>
 													<Representation>None</Representation>

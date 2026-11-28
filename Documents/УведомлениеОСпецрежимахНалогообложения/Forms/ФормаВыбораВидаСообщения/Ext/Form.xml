@@ -68,7 +68,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
-					<Shortcut>Cmd+Option+F</Shortcut>
+					<Shortcut>F</Shortcut>
 					<ClearButton>true</ClearButton>
 					<InputHint>
 						<v8:item>

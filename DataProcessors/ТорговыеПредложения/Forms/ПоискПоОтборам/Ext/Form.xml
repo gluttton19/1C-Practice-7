@@ -72,7 +72,7 @@
 										<InputField name="СтрокаПоиска" id="820">
 											<DataPath>СтрокаПоиска</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<Shortcut>Option+Q</Shortcut>
+											<Shortcut>Q</Shortcut>
 											<GroupHorizontalAlign>Left</GroupHorizontalAlign>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<HorizontalStretch>true</HorizontalStretch>

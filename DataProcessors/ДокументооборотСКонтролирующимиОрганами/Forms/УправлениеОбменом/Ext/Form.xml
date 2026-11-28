@@ -14249,7 +14249,7 @@
 					<v8:content>Обновить текущий список</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+R</Shortcut>
+			<Shortcut>Shift+R</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Refresh</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -14498,7 +14498,7 @@
 					<v8:content>Обновить текущий список</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+R</Shortcut>
+			<Shortcut>Shift+R</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Refresh</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -14702,7 +14702,7 @@
 					<v8:content>Обновить текущий список</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+R</Shortcut>
+			<Shortcut>Shift+R</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Refresh</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -14828,7 +14828,7 @@
 					<v8:content>Обновить текущий список</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+R</Shortcut>
+			<Shortcut>Shift+R</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Refresh</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -15107,7 +15107,7 @@
 					<v8:content>Обновить текущий список</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+R</Shortcut>
+			<Shortcut>Shift+R</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Refresh</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -15243,7 +15243,7 @@
 					<v8:content>Обновить текущий список</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+R</Shortcut>
+			<Shortcut>Shift+R</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Refresh</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -15370,7 +15370,7 @@
 					<v8:content>Обновить текущий список</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+R</Shortcut>
+			<Shortcut>Shift+R</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Refresh</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -15511,7 +15511,7 @@
 					<v8:content>Обновить текущий список</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+R</Shortcut>
+			<Shortcut>Shift+R</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Refresh</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -15843,7 +15843,7 @@
 					<v8:content>Обновить текущий список</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+R</Shortcut>
+			<Shortcut>Shift+R</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Refresh</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

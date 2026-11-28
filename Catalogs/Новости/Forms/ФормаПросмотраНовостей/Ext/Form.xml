@@ -95,7 +95,7 @@
 						<InputField name="СтрокаПоиска" id="450">
 							<DataPath>СтрокаПоиска</DataPath>
 							<TitleLocation>None</TitleLocation>
-							<Shortcut>Option+Shift+F</Shortcut>
+							<Shortcut>Shift+F</Shortcut>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<HorizontalStretch>true</HorizontalStretch>
 							<ContextMenu name="СтрокаПоискаКонтекстноеМеню" id="451"/>

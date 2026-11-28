@@ -2808,7 +2808,7 @@
 					<v8:content>Загрузить данные из ТСД</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+S</Shortcut>
+			<Shortcut>S</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ЗагрузитьИзТСДИС</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>

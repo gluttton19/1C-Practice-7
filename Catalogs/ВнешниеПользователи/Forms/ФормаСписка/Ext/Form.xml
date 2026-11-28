@@ -1611,7 +1611,7 @@
 					<v8:content>Назначить группы</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+M</Shortcut>
+			<Shortcut>Shift+M</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.MoveItem</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

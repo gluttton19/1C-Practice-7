@@ -3112,7 +3112,7 @@
 					<v8:content>Состояние завершен успешно</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+Y</Shortcut>
+			<Shortcut>Y</Shortcut>
 			<Action>ИзменитьСостояниеЗаказа</Action>
 			<AssociatedTableElementId xsi:type="xs:string">Список</AssociatedTableElementId>
 		</Command>
@@ -3129,7 +3129,7 @@
 					<v8:content>Состояние отменен</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+N</Shortcut>
+			<Shortcut>N</Shortcut>
 			<Action>ОтменитьЗаказы</Action>
 			<AssociatedTableElementId xsi:type="xs:string">Список</AssociatedTableElementId>
 		</Command>

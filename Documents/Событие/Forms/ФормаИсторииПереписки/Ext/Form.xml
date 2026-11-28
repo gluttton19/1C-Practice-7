@@ -1692,7 +1692,7 @@
 					<v8:content>Пометить как прочтенные / непрочтенные</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПометитьКакПрочитанное</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>

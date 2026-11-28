@@ -1646,7 +1646,7 @@
 							<v8:content>Разрешение на проживание группа</v8:content>
 						</v8:item>
 					</ToolTip>
-					<Shortcut>Option+2</Shortcut>
+					<Shortcut>2</Shortcut>
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
 					<ControlRepresentation>Button</ControlRepresentation>

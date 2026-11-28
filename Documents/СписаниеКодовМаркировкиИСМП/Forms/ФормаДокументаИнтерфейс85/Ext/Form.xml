@@ -607,7 +607,7 @@
 															<v8:content>Вид документа</v8:content>
 														</v8:item>
 													</Title>
-													<Shortcut>Cmd+S</Shortcut>
+													<Shortcut>S</Shortcut>
 													<EditMode>EnterOnInput</EditMode>
 													<AutoEditMode>true</AutoEditMode>
 													<ListChoiceMode>true</ListChoiceMode>
@@ -2398,7 +2398,7 @@
 					<v8:content>Записать</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+S</Shortcut>
+			<Shortcut>S</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Write</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -2443,7 +2443,7 @@
 					<v8:content>Провести документ и закрыть форму</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Enter</Shortcut>
+			<Shortcut>Enter</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.WriteAndClose</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

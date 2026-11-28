@@ -508,7 +508,7 @@
 					<Representation>Auto</Representation>
 					<ToolTip/>
 					<Picture/>
-					<Shortcut>Cmd+F8</Shortcut>
+					<Shortcut>F8</Shortcut>
 					<OnMainServerUnavalableBehavior>Auto</OnMainServerUnavalableBehavior>
 				</Properties>
 			</Command>

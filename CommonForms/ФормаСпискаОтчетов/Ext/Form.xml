@@ -121,7 +121,7 @@
 									<v8:content>Поиск отчетов по наименованиям, описаниям, тегам, именам авторов, а также по наименованиям полей и другим настройкам.</v8:content>
 								</v8:item>
 							</ToolTip>
-							<Shortcut>Cmd+F</Shortcut>
+							<Shortcut>F</Shortcut>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoEditMode>true</AutoEditMode>
 							<ChoiceButton>false</ChoiceButton>

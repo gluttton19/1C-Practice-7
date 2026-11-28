@@ -1738,7 +1738,7 @@
 					<v8:content>Ответить</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+R</Shortcut>
+			<Shortcut>R</Shortcut>
 			<Action>Ответить</Action>
 			<Representation>Picture</Representation>
 			<CurrentRowUse>Use</CurrentRowUse>
@@ -1778,7 +1778,7 @@
 					<v8:content>Пометить как прочитанное / непрочитанное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПрочтенноеПисьмоОбменСБанками</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -1802,7 +1802,7 @@
 					<v8:content>Переслать</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+T</Shortcut>
+			<Shortcut>T</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПереслатьОбменСБанками</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -1890,7 +1890,7 @@
 					<v8:content>Сохранить файл</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+S</Shortcut>
+			<Shortcut>S</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.SaveFile</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

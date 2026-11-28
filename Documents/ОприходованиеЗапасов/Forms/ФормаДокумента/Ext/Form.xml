@@ -1735,7 +1735,7 @@
 					<v8:content>Скопировать строки в буфер обмена</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Option+C</Shortcut>
+			<Shortcut>C</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.КопированиеСтрок</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -1758,7 +1758,7 @@
 					<v8:content>Вставить строки из буфера обмена</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Option+V</Shortcut>
+			<Shortcut>V</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ВставкаСтрок</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>

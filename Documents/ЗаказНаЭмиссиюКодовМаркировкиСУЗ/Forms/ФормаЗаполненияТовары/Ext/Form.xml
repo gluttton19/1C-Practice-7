@@ -286,7 +286,7 @@
 							<DataPath>СпособВводаВОборот</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<TitleLocation>None</TitleLocation>
-							<Shortcut>Cmd+S</Shortcut>
+							<Shortcut>S</Shortcut>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoEditMode>true</AutoEditMode>
 							<ListChoiceMode>true</ListChoiceMode>

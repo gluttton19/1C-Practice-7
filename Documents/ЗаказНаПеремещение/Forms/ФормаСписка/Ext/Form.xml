@@ -2002,7 +2002,7 @@
 					<v8:content>Состояние завершен успешно</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+Y</Shortcut>
+			<Shortcut>Y</Shortcut>
 			<Action>УстановитьСостояниеЗаказа</Action>
 			<AssociatedTableElementId xsi:type="xs:string">Список</AssociatedTableElementId>
 			<ActionPurpose>Finish</ActionPurpose>
@@ -2020,7 +2020,7 @@
 					<v8:content>Состояние отменен</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+N</Shortcut>
+			<Shortcut>N</Shortcut>
 			<Action>УстановитьСостояниеЗаказа</Action>
 			<AssociatedTableElementId xsi:type="xs:string">Список</AssociatedTableElementId>
 		</Command>
