@@ -116572,5 +116572,7 @@
 		<Metadata name="XDTOPackage.ЯндексАвторизация.Package" id="4baf4654-d505-4010-a892-b82ddb175c60.0" configVersion="6a5c1d2d38a63b4f9996db9a7756f64000000000"/>
 		<Metadata name="XDTOPackage.ЯндексДиск" id="7f216240-c83d-4b97-b458-f77ce0e09030" configVersion="7ca7fcee793b544a8b8daca7bbea41a300000000"/>
 		<Metadata name="XDTOPackage.ЯндексДиск.Package" id="7f216240-c83d-4b97-b458-f77ce0e09030.0" configVersion="285e5dc32107d54eabdabb33d5f3ea8200000000"/>
+		<Metadata name="CommonModule._КонтрольСклада" id="3b675c15-fbe0-476b-b3e5-19df1b4d855c" configVersion="4f4d5f58d9de8740a550360b935d5bee00000000"/>
+		<Metadata name="EventSubscription._КонтрольСкладаПриЗаписи" id="6d71956f-65d6-49ce-8a81-2efe0cdbcee0" configVersion="fd713c28045fd74e8c30598fc213adbd00000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
