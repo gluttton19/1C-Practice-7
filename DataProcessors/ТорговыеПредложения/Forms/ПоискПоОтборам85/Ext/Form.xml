@@ -227,7 +227,7 @@
 								<InputField name="СтрокаПоиска" id="820">
 									<DataPath>СтрокаПоиска</DataPath>
 									<TitleLocation>None</TitleLocation>
-									<Shortcut>Option+Q</Shortcut>
+									<Shortcut>Q</Shortcut>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<ClearButton>true</ClearButton>
 									<ChooseType>false</ChooseType>

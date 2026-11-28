@@ -56,7 +56,7 @@
 							<v8:content>Главное</v8:content>
 						</v8:item>
 					</Title>
-					<Shortcut>Option+1</Shortcut>
+					<Shortcut>1</Shortcut>
 					<Group>Vertical</Group>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаГлавноеРасширеннаяПодсказка" id="4"/>
@@ -499,7 +499,7 @@
 							<v8:content>Объекты</v8:content>
 						</v8:item>
 					</Title>
-					<Shortcut>Option+2</Shortcut>
+					<Shortcut>2</Shortcut>
 					<Group>Vertical</Group>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаОбъектыРасширеннаяПодсказка" id="6"/>
@@ -1036,7 +1036,7 @@
 							<v8:content>Конфликты</v8:content>
 						</v8:item>
 					</Title>
-					<Shortcut>Option+3</Shortcut>
+					<Shortcut>3</Shortcut>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.ПриоритетыВыполнения.RowsCount</TitleDataPath>
 					<ScrollOnCompress>false</ScrollOnCompress>
@@ -1970,7 +1970,7 @@
 					<v8:content>Заполнить Текущий</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+1</Shortcut>
+			<Shortcut>1</Shortcut>
 			<Action>ЗаполнитьОбработчик1</Action>
 		</Command>
 		<Command name="ЗаполнитьОбработчик2" id="4">
@@ -1986,7 +1986,7 @@
 					<v8:content>Заполнить Конфликтующий</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+2</Shortcut>
+			<Shortcut>2</Shortcut>
 			<Action>ЗаполнитьОбработчик2</Action>
 		</Command>
 		<Command name="ЗаполнитьЛюбой" id="5">
@@ -2002,7 +2002,7 @@
 					<v8:content>Заполнить обработчик1</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+3</Shortcut>
+			<Shortcut>3</Shortcut>
 			<Action>ЗаполнитьЛюбой</Action>
 		</Command>
 		<Command name="ДобавитьОбъектОбработчикаВЧитаемые" id="6">
@@ -2102,7 +2102,7 @@
 					<v8:content>Выделить пустой порядок</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+A</Shortcut>
+			<Shortcut>Shift+A</Shortcut>
 			<Action>ВыделитьПустойПорядок</Action>
 		</Command>
 		<Command name="СведенияОБлокировке" id="8">

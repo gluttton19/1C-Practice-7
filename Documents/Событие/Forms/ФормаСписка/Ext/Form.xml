@@ -4427,7 +4427,7 @@
 					<v8:content>Пометить как прочтенные / непрочтенные</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПометитьКакПрочитанное</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -4920,7 +4920,7 @@
 					<v8:content>Проверить почту</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+F5</Shortcut>
+			<Shortcut>F5</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Refresh</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

@@ -64,7 +64,7 @@
 					<v8:content>Выполнение диагностики</v8:content>
 				</v8:item>
 			</Title>
-			<Shortcut>Cmd+V</Shortcut>
+			<Shortcut>V</Shortcut>
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>WeakSeparation</Representation>

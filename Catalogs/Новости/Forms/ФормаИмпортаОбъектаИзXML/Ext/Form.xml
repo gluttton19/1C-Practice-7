@@ -79,7 +79,7 @@
 					<v8:content>Загрузить</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+L</Shortcut>
+			<Shortcut>L</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.OpenFile</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

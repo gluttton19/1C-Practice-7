@@ -1202,7 +1202,7 @@
 					<v8:content>Назад</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+BackSpace</Shortcut>
+			<Shortcut>BackSpace</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.GoBack</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

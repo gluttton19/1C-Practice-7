@@ -311,7 +311,7 @@
 								<InputField name="Поиск" id="171">
 									<DataPath>Поиск</DataPath>
 									<TitleLocation>None</TitleLocation>
-									<Shortcut>Cmd+F</Shortcut>
+									<Shortcut>F</Shortcut>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>25</MaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>

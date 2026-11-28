@@ -336,7 +336,7 @@
 					<v8:content>Распечатать заявление на возврат</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+P</Shortcut>
+			<Shortcut>Shift+P</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.PrintImmediately</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

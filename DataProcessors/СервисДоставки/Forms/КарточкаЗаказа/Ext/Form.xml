@@ -3978,7 +3978,7 @@
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
-															<Shortcut>Option+F1</Shortcut>
+															<Shortcut>F1</Shortcut>
 															<Width>9</Width>
 															<MaxWidth>28</MaxWidth>
 															<HorizontalStretch>false</HorizontalStretch>

@@ -131,7 +131,7 @@
 						<InputField name="СтрокаПоиска" id="181">
 							<DataPath>СтрокаПоиска</DataPath>
 							<TitleLocation>None</TitleLocation>
-							<Shortcut>Option+F3</Shortcut>
+							<Shortcut>F3</Shortcut>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>21</MaxWidth>
 							<ClearButton>true</ClearButton>
@@ -1609,7 +1609,7 @@
 					<v8:content>Создать новый элемент списка</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+S</Shortcut>
+			<Shortcut>Shift+S</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.CreateListItem</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1631,7 +1631,7 @@
 					<v8:content>Искать вперед</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+F2</Shortcut>
+			<Shortcut>F2</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.FindNext</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1653,7 +1653,7 @@
 					<v8:content>Искать вперед</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+Shift+F2</Shortcut>
+			<Shortcut>Shift+F2</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.FindPrevious</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1675,7 +1675,7 @@
 					<v8:content>Прайс лист скопировать</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+Shift+S</Shortcut>
+			<Shortcut>Shift+S</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.CloneObject</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1695,7 +1695,7 @@
 					<v8:content>Прайс лист выбрать</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Shift+O</Shortcut>
+			<Shortcut>Shift+O</Shortcut>
 			<Action>ПрайсЛистВыбрать</Action>
 		</Command>
 		<Command name="ФайлОтправить" id="10">

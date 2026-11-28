@@ -91,7 +91,7 @@
 							<v8:content>Дополнительные действия при завершении работы:</v8:content>
 						</v8:item>
 					</Title>
-					<Shortcut>Cmd+S</Shortcut>
+					<Shortcut>S</Shortcut>
 					<Group>Vertical</Group>
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>

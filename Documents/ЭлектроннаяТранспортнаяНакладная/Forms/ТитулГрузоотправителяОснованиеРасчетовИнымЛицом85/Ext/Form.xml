@@ -85,7 +85,7 @@
 							<v8:content>Группа номер и дата</v8:content>
 						</v8:item>
 					</Title>
-					<Shortcut>Cmd+T</Shortcut>
+					<Shortcut>T</Shortcut>
 					<Group>AlwaysHorizontal</Group>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>

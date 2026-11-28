@@ -2640,7 +2640,7 @@
 					<v8:content>Копировать</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+C</Shortcut>
+			<Shortcut>C</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.КопированиеСтрок</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -2661,7 +2661,7 @@
 					<v8:content>Вырезать</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+X</Shortcut>
+			<Shortcut>X</Shortcut>
 			<Action>ОбработатьHTMLКоманду</Action>
 			<ModifiesSavedData>true</ModifiesSavedData>
 		</Command>
@@ -2918,7 +2918,7 @@
 					<v8:content>Выделить всё</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+A</Shortcut>
+			<Shortcut>A</Shortcut>
 			<Action>ОбработатьHTMLКоманду</Action>
 			<ModifiesSavedData>true</ModifiesSavedData>
 		</Command>
@@ -2955,7 +2955,7 @@
 					<v8:content>Вернуть</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Y</Shortcut>
+			<Shortcut>Y</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПовторитьДействие</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -3096,7 +3096,7 @@
 					<v8:content>Отменить</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Z</Shortcut>
+			<Shortcut>Z</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ОтменитьДействие</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>

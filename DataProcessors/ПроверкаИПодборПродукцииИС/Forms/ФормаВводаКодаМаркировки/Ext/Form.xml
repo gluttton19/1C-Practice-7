@@ -632,7 +632,7 @@
 					<v8:content>Добавить без кода маркировки</v8:content>
 				</v8:item>
 			</Title>
-			<Shortcut>Cmd+Z</Shortcut>
+			<Shortcut>Z</Shortcut>
 			<Action>ДобавитьБезКодаМаркировки</Action>
 			<ActionPurpose>Finish</ActionPurpose>
 		</Command>

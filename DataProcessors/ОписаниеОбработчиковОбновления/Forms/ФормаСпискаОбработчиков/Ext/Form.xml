@@ -1586,7 +1586,7 @@
 					<v8:content>Показать код  выделенных обработчиков</v8:content>
 				</v8:item>
 			</Title>
-			<Shortcut>Cmd+1</Shortcut>
+			<Shortcut>1</Shortcut>
 			<Action>ПоказатьТекстМодулей</Action>
 			<AssociatedTableElementId xsi:type="xs:string">ОбработчикиОбновления</AssociatedTableElementId>
 		</Command>

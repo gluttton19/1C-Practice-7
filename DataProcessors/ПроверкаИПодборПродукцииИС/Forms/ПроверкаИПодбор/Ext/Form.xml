@@ -5656,7 +5656,7 @@
 					<v8:content>Напечатать упаковку</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+P</Shortcut>
+			<Shortcut>P</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Print</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

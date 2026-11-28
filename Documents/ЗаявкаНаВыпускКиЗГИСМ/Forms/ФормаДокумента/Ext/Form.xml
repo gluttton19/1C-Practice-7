@@ -1618,7 +1618,7 @@
 					<v8:content>Записать документ и закрыть форму</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Enter</Shortcut>
+			<Shortcut>Enter</Shortcut>
 			<Action>ЗаписатьИЗакрыть</Action>
 			<ModifiesSavedData>true</ModifiesSavedData>
 			<CurrentRowUse>DontUse</CurrentRowUse>
@@ -1637,7 +1637,7 @@
 					<v8:content>Записать документ</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+S</Shortcut>
+			<Shortcut>S</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Write</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

@@ -2447,7 +2447,7 @@
 					<v8:content>Адрес</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+A</Shortcut>
+			<Shortcut>A</Shortcut>
 			<Action>Адрес</Action>
 		</Command>
 		<Command name="ДолжностьРуководителя" id="16">
@@ -2463,7 +2463,7 @@
 					<v8:content>Должность руководителя</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+D</Shortcut>
+			<Shortcut>D</Shortcut>
 			<Action>ДолжностьРуководителя</Action>
 		</Command>
 		<Command name="ИНН" id="17">
@@ -2479,7 +2479,7 @@
 					<v8:content>ИНН</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+I</Shortcut>
+			<Shortcut>I</Shortcut>
 			<Action>ИНН</Action>
 		</Command>
 		<Command name="Исполнитель" id="18">
@@ -2495,7 +2495,7 @@
 					<v8:content>Исполнитель</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+O</Shortcut>
+			<Shortcut>O</Shortcut>
 			<Action>Исполнитель</Action>
 		</Command>
 		<Command name="ИФНС" id="19">
@@ -2511,7 +2511,7 @@
 					<v8:content>ИФНС</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+W</Shortcut>
+			<Shortcut>W</Shortcut>
 			<Action>ИФНС</Action>
 		</Command>
 		<Command name="КПП" id="20">
@@ -2527,7 +2527,7 @@
 					<v8:content>КПП</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+K</Shortcut>
+			<Shortcut>K</Shortcut>
 			<Action>КПП</Action>
 		</Command>
 		<Command name="НаименованиеОрганизации" id="21">
@@ -2543,7 +2543,7 @@
 					<v8:content>Наименование организации</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+N</Shortcut>
+			<Shortcut>N</Shortcut>
 			<Action>НаименованиеОрганизации</Action>
 		</Command>
 		<Command name="ОГРН" id="22">
@@ -2559,7 +2559,7 @@
 					<v8:content>ОГРН</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+O</Shortcut>
+			<Shortcut>O</Shortcut>
 			<Action>ОГРН</Action>
 		</Command>
 		<Command name="Руководитель" id="23">
@@ -2575,7 +2575,7 @@
 					<v8:content>Руководитель</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+R</Shortcut>
+			<Shortcut>R</Shortcut>
 			<Action>Руководитель</Action>
 		</Command>
 		<Command name="Сегодня" id="24">
@@ -2591,7 +2591,7 @@
 					<v8:content>Сегодня</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+D</Shortcut>
+			<Shortcut>D</Shortcut>
 			<Action>Сегодня</Action>
 		</Command>
 		<Command name="Телефон" id="25">
@@ -2607,7 +2607,7 @@
 					<v8:content>Телефон</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+T</Shortcut>
+			<Shortcut>T</Shortcut>
 			<Action>Телефон</Action>
 		</Command>
 		<Command name="Требование" id="26">
@@ -2623,7 +2623,7 @@
 					<v8:content>Требование</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+Q</Shortcut>
+			<Shortcut>Q</Shortcut>
 			<Action>Требование</Action>
 		</Command>
 		<Command name="ВставитьПериод" id="27">
@@ -2639,7 +2639,7 @@
 					<v8:content>Вставить период</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+P</Shortcut>
+			<Shortcut>P</Shortcut>
 			<Action>ВставитьПериод</Action>
 		</Command>
 		<Command name="ВставитьОтчет" id="28">
@@ -2655,7 +2655,7 @@
 					<v8:content>Вставить отчет</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+Y</Shortcut>
+			<Shortcut>Y</Shortcut>
 			<Action>ВставитьОтчет</Action>
 		</Command>
 		<Command name="ВставитьКонтрагента" id="29">
@@ -2671,7 +2671,7 @@
 					<v8:content>Вставить контрагента</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+U</Shortcut>
+			<Shortcut>U</Shortcut>
 			<Action>ВставитьКонтрагента</Action>
 		</Command>
 		<Command name="ВставитьЧислоПрописью" id="30">
@@ -2687,7 +2687,7 @@
 					<v8:content>Вставить число прописью</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+E</Shortcut>
+			<Shortcut>E</Shortcut>
 			<Action>ВставитьЧислоПрописью</Action>
 		</Command>
 		<Command name="ВыбратьСканыИзПредыдущихОтветов" id="31">

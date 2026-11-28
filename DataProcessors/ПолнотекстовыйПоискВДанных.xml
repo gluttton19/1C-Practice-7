@@ -48,7 +48,7 @@
 					<Representation>Auto</Representation>
 					<ToolTip/>
 					<Picture/>
-					<Shortcut>Cmd+Option+F</Shortcut>
+					<Shortcut>F</Shortcut>
 					<OnMainServerUnavalableBehavior>Auto</OnMainServerUnavalableBehavior>
 				</Properties>
 			</Command>

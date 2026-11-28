@@ -678,7 +678,7 @@
 					<v8:content>Найти</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+F</Shortcut>
+			<Shortcut>F</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Find</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -701,7 +701,7 @@
 					<v8:content>Отменить поиск</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Q</Shortcut>
+			<Shortcut>Q</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.CancelSearch</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

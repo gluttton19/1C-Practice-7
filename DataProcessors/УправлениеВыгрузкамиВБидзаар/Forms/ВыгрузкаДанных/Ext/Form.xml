@@ -970,7 +970,7 @@
 					<v8:content>Выгрузить данные (Alt+W)</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+W</Shortcut>
+			<Shortcut>W</Shortcut>
 			<Action>ВыгрузитьДанные</Action>
 			<Representation>TextPicture</Representation>
 			<ActionPurpose>Finish</ActionPurpose>

@@ -809,7 +809,7 @@
 					<v8:content>Копировать</v8:content>
 				</v8:item>
 			</Title>
-			<Shortcut>Cmd+C</Shortcut>
+			<Shortcut>C</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.СкопироватьВБуферОбмена</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>

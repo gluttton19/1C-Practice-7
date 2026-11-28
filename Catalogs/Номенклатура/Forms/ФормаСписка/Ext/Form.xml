@@ -6509,7 +6509,7 @@
 																		<InputField name="СтрокаПоиска" id="1549">
 																			<DataPath>СтрокаПоиска</DataPath>
 																			<TitleLocation>None</TitleLocation>
-																			<Shortcut>Cmd+Shift+D</Shortcut>
+																			<Shortcut>Shift+D</Shortcut>
 																			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
 																			<EditMode>EnterOnInput</EditMode>
 																			<AutoEditMode>true</AutoEditMode>
@@ -13238,7 +13238,7 @@
 					<v8:content>Перейти к списку номенклатуры</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+F2</Shortcut>
+			<Shortcut>F2</Shortcut>
 			<Action>ПерейтиСписок</Action>
 		</Command>
 		<Command name="ПерейтиПоиск" id="64">
@@ -13254,7 +13254,7 @@
 					<v8:content>Перейти поиск</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+F3</Shortcut>
+			<Shortcut>F3</Shortcut>
 			<Action>ПерейтиПоиск</Action>
 		</Command>
 		<Command name="ПерейтиИерархия" id="65">
@@ -13270,7 +13270,7 @@
 					<v8:content>Перейти иерархия</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+F5</Shortcut>
+			<Shortcut>F5</Shortcut>
 			<Action>ПерейтиИерархия</Action>
 		</Command>
 		<Command name="ПерейтиКорзина" id="66">
@@ -13286,7 +13286,7 @@
 					<v8:content>Перейти корзина</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+F6</Shortcut>
+			<Shortcut>F6</Shortcut>
 			<Action>ПерейтиКорзина</Action>
 		</Command>
 		<Command name="ЗагрузкаДанныхИзExcel" id="67">

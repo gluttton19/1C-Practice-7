@@ -840,7 +840,7 @@
 											<v8:content>Вид</v8:content>
 										</v8:item>
 									</Title>
-									<Shortcut>Cmd+S</Shortcut>
+									<Shortcut>S</Shortcut>
 									<MaxWidth>28</MaxWidth>
 									<CreateButton>false</CreateButton>
 									<QuickChoice>true</QuickChoice>

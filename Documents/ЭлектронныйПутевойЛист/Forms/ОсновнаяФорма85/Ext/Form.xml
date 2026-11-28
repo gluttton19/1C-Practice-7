@@ -1193,7 +1193,7 @@
 																									<v8:content>Вид медосмотра</v8:content>
 																								</v8:item>
 																							</ToolTip>
-																							<Shortcut>Cmd+S</Shortcut>
+																							<Shortcut>S</Shortcut>
 																							<RadioButtonType>Tumbler</RadioButtonType>
 																							<ColumnsCount>2</ColumnsCount>
 																							<ChoiceList>
@@ -5151,7 +5151,7 @@
 					<v8:content>QR-код для ГИБДД</v8:content>
 				</v8:item>
 			</Title>
-			<Shortcut>Cmd+S</Shortcut>
+			<Shortcut>S</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.QRКодЭПДБЭД</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>

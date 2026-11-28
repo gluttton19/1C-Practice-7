@@ -132,7 +132,7 @@
 											<v8:content>Поиск по колонке "Вид"</v8:content>
 										</v8:item>
 									</ToolTip>
-									<Shortcut>Cmd+Option+F</Shortcut>
+									<Shortcut>F</Shortcut>
 									<ClearButton>true</ClearButton>
 									<ChooseType>false</ChooseType>
 									<InputHint>

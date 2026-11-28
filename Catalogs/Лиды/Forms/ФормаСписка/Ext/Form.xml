@@ -1080,7 +1080,7 @@
 										<InputField name="ОтборПоиск" id="463">
 											<DataPath>ОтборПоиск</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<Shortcut>Cmd+F</Shortcut>
+											<Shortcut>F</Shortcut>
 											<GroupHorizontalAlign>Right</GroupHorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<AutoEditMode>true</AutoEditMode>

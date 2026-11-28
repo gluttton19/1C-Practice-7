@@ -70,7 +70,7 @@
 									<v8:content>Введите часть наименования или код искомого элемента в строку поиска</v8:content>
 								</v8:item>
 							</ToolTip>
-							<Shortcut>Option+1</Shortcut>
+							<Shortcut>1</Shortcut>
 							<DropListButton>false</DropListButton>
 							<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
 							<ClearButton>true</ClearButton>

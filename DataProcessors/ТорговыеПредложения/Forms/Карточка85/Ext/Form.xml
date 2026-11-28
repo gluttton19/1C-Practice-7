@@ -2518,7 +2518,7 @@
 					<v8:content>Добавить в корзину</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+K</Shortcut>
+			<Shortcut>K</Shortcut>
 			<Action>ДобавитьВКорзину</Action>
 		</Command>
 		<Command name="ПредыдущаяКартинка" id="2">

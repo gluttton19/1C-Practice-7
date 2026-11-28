@@ -1173,7 +1173,7 @@
 					<v8:content>Поиск</v8:content>
 				</v8:item>
 			</Title>
-			<Shortcut>Option+F</Shortcut>
+			<Shortcut>F</Shortcut>
 			<Action>Поиск</Action>
 			<AssociatedTableElementId xsi:type="xs:string">Список</AssociatedTableElementId>
 		</Command>

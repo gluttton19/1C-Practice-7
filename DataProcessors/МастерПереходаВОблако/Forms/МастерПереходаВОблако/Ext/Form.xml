@@ -4110,7 +4110,7 @@
 					<v8:content>Далее</v8:content>
 				</v8:item>
 			</Title>
-			<Shortcut>Option+1</Shortcut>
+			<Shortcut>1</Shortcut>
 			<Action>Далее</Action>
 			<ActionPurpose>Finish</ActionPurpose>
 		</Command>
@@ -4121,7 +4121,7 @@
 					<v8:content>Назад</v8:content>
 				</v8:item>
 			</Title>
-			<Shortcut>Option+2</Shortcut>
+			<Shortcut>2</Shortcut>
 			<Action>Назад</Action>
 			<ActionPurpose>Finish</ActionPurpose>
 		</Command>

@@ -13982,7 +13982,7 @@
 					<v8:content>Пометить как прочтенное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПрочтенноеПисьмо</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -14134,7 +14134,7 @@
 					<v8:content>Сортировать отчеты по периоду</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Option+S</Shortcut>
+			<Shortcut>S</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПоляИСортировки</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -15270,7 +15270,7 @@
 					<v8:content>Пометить как прочтенное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПрочтенноеПисьмо</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -15294,7 +15294,7 @@
 					<v8:content>Пометить как прочтенное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПрочтенноеПисьмо</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -15318,7 +15318,7 @@
 					<v8:content>Пометить как прочтенное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПрочтенноеПисьмо</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -15342,7 +15342,7 @@
 					<v8:content>Пометить как прочтенное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПрочтенноеПисьмо</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -15366,7 +15366,7 @@
 					<v8:content>Пометить как прочтенное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПрочтенноеПисьмо</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -15390,7 +15390,7 @@
 					<v8:content>Пометить как прочтенное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПрочтенноеПисьмо</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -15414,7 +15414,7 @@
 					<v8:content>Пометить как прочтенное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПрочтенноеПисьмо</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -15438,7 +15438,7 @@
 					<v8:content>Пометить как прочтенное</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+M</Shortcut>
+			<Shortcut>M</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПрочтенноеПисьмо</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>

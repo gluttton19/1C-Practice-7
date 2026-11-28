@@ -52,7 +52,7 @@
 						<InputField name="СтрокаПоиска" id="5">
 							<DataPath>СтрокаПоиска</DataPath>
 							<TitleLocation>None</TitleLocation>
-							<Shortcut>Option+F</Shortcut>
+							<Shortcut>F</Shortcut>
 							<ClearButton>true</ClearButton>
 							<EditTextUpdate>OnValueChange</EditTextUpdate>
 							<InputHint>
@@ -1084,7 +1084,7 @@
 														<InputField name="СтрокаПоискаКатегорий" id="306">
 															<DataPath>СтрокаПоискаКатегорий</DataPath>
 															<TitleLocation>None</TitleLocation>
-															<Shortcut>Option+1</Shortcut>
+															<Shortcut>1</Shortcut>
 															<GroupHorizontalAlign>Right</GroupHorizontalAlign>
 															<Width>20</Width>
 															<HorizontalStretch>false</HorizontalStretch>

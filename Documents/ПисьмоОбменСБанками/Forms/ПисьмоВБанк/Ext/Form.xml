@@ -1080,7 +1080,7 @@
 					<v8:content>Записать</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+S</Shortcut>
+			<Shortcut>S</Shortcut>
 			<Action>ЗаписатьЧерновик</Action>
 			<Representation>TextPicture</Representation>
 			<ActionPurpose>Finish</ActionPurpose>
@@ -1098,7 +1098,7 @@
 					<v8:content>Переслать</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+T</Shortcut>
+			<Shortcut>T</Shortcut>
 			<Picture>
 				<xr:Ref>CommonPicture.ПереслатьОбменСБанками</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>

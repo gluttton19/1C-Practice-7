@@ -338,7 +338,7 @@
 												</InputField>
 												<InputField name="ВидВозврата" id="475">
 													<DataPath>Объект.ВидВозврата</DataPath>
-													<Shortcut>Cmd+S</Shortcut>
+													<Shortcut>S</Shortcut>
 													<EditMode>EnterOnInput</EditMode>
 													<AutoEditMode>true</AutoEditMode>
 													<OpenButton>false</OpenButton>
@@ -1354,7 +1354,7 @@
 					<v8:content>Записать документ</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+S</Shortcut>
+			<Shortcut>S</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.Write</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1399,7 +1399,7 @@
 					<v8:content>Провести документ и закрыть форму</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Shortcut>Cmd+Enter</Shortcut>
+			<Shortcut>Enter</Shortcut>
 			<Picture>
 				<xr:Ref>StdPicture.WriteAndClose</xr:Ref>
 				<xr:LoadTransparent>true</xr:LoadTransparent>

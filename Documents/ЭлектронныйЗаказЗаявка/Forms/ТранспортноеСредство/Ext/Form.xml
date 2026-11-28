@@ -310,7 +310,7 @@
 									<v8:content>Тип владения</v8:content>
 								</v8:item>
 							</ToolTip>
-							<Shortcut>Cmd+S</Shortcut>
+							<Shortcut>S</Shortcut>
 							<Width>1</Width>
 							<ListChoiceMode>true</ListChoiceMode>
 							<AutoMarkIncomplete>true</AutoMarkIncomplete>
